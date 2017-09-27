@@ -2,6 +2,8 @@ Here are some tips to help with the development and maintenance of this project.
 
 ## Cloning for development:
 
+Go to `wp-content/plugins` under your development WordPress installation and clone this repository using the follow command:
+
 ```bash
 git clone git@github.com:mercadopago/cart-woocommerce.git woocommerce-mercadopago
 ```
