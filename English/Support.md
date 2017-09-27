@@ -8,6 +8,6 @@ If you have any questions, problems or errors we have a support channel. Send an
 
 > HINT: You can get the module version in the plugin list of your WordPress administration page:
 >
-> ![Developer](https://raw.githubusercontent.com/mercadopago/cart-woocommerce/master/README.img/wiki3/plugins_menu.png)
+> ![Developer](/images/wiki3/plugins_menu.png)
 
 Don't worry... We will help you as soon as possible.

@@ -1,4 +1,4 @@
-![Mercado Pago](https://raw.githubusercontent.com/mercadopago/cart-woocommerce/master/README.img/logo.png)
+![Mercado Pago](/images/logo.png)
 
 ## Documentation in English
 
