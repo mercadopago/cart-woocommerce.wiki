@@ -1,4 +1,4 @@
-![Mercado Pago](/images/logo.png)
+[[/images/logo.png|Mercado Pago]]
 
 ## Documentation in English
 
