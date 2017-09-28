@@ -1,6 +1,8 @@
 [[/images/logo.png|Mercado Pago]]
 
-[[/images/wiki3/MLA.png|height=48]] [[/images/wiki3/MLB.png|Mercado Pago]] [[/images/wiki3/MLC.png|Mercado Pago]] [[/images/wiki3/MCO.png|Mercado Pago]] [[/images/wiki3/MLM.png|Mercado Pago]] [[/images/wiki3/MPE.png|Mercado Pago]] [[/images/wiki3/MLU.png|Mercado Pago]] [[/images/wiki3/MLV.png|Mercado Pago]]
+![test image size](/img/wiki3/MLA.pn){:height="50%" width="50%"}
+
+[[/images/wiki3/MLB.png|Mercado Pago]] [[/images/wiki3/MLC.png|Mercado Pago]] [[/images/wiki3/MCO.png|Mercado Pago]] [[/images/wiki3/MLM.png|Mercado Pago]] [[/images/wiki3/MPE.png|Mercado Pago]] [[/images/wiki3/MLU.png|Mercado Pago]] [[/images/wiki3/MLV.png|Mercado Pago]]
 
 ## Documentation in English
 
