@@ -2,7 +2,7 @@ This process will explain how to configure the module to accept payments with Ba
 
 1. On your store administration, go to *WooCommerce > Settings > Checkout* tab. In *Checkout Options*, click in *Mercado Pago - Basic Checkout*. You should get the following page:
 
-[[/images/basic_checkout.png|Installation Instructions]]
+[[/images/wiki3/basic_checkout_config.png|Installation Instructions]]
 
 2. In *Mercado Pago Credentials*, you should configure your credentials *Client_id* and *Client_secret*. Remember that you can obtain your *Client_id* and *Client_secret*, accordingly to your country, in the following links:
 
