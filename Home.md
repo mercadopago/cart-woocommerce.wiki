@@ -1,12 +1,8 @@
 [[/images/logo.png|Mercado Pago]]
 
-![test image size](/images/wiki3/MLA.png){:height="50%" width="50%"}
-
-[[/images/wiki3/MLB.png|Mercado Pago]] [[/images/wiki3/MLC.png|Mercado Pago]] [[/images/wiki3/MCO.png|Mercado Pago]] [[/images/wiki3/MLM.png|Mercado Pago]] [[/images/wiki3/MPE.png|Mercado Pago]] [[/images/wiki3/MLU.png|Mercado Pago]] [[/images/wiki3/MLV.png|Mercado Pago]]
-
 ## Documentation in English
 
-Mercado Pago integration Module for WooCommerce
+Mercado Pago Integration Module for WooCommerce
 
 * [Requirements](https://github.com/mercadopago/cart-woocommerce/wiki/Requirements)
 * [Features](https://github.com/mercadopago/cart-woocommerce/wiki/Features)
@@ -24,7 +20,7 @@ Mercado Pago integration Module for WooCommerce
 
 ## Documentación en Español
 
-Módulo de integración de Mercado Pago para WooCommerce
+Módulo de Integración de Mercado Pago para WooCommerce
 
 * [Requisitos](https://github.com/mercadopago/cart-woocommerce/wiki/Requisitos-en-Español)
 * [Funcionalidad](https://github.com/mercadopago/cart-woocommerce/wiki/Funcionalidad)
@@ -42,7 +38,7 @@ Módulo de integración de Mercado Pago para WooCommerce
 
 ## Documentação em Português
 
-Modulo de integração do Mercado Pago para WooCommerce
+Modulo de Integração do Mercado Pago para WooCommerce
 
 * [Requisitos](https://github.com/mercadopago/cart-woocommerce/wiki/Requisitos)
 * [Funcionalidades](https://github.com/mercadopago/cart-woocommerce/wiki/Funcionalidades)
