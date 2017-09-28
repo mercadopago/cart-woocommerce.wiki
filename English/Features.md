@@ -3,7 +3,7 @@ The module of Mercado Pago for WooCommerce is integrated with the following feat
 * Mercado Pago General Configurations
 [[/images/wiki3/mercadopago_config.png|Installation Instructions]]
 
-* [Basic Checkout (Redirect, Iframe ou Lightbox)](https://www.mercadopago.com.br/developers/en/solutions/payments/basic-checkout/receive-payments/)
+* [Basic Checkout (Redirect, Iframe or Lightbox)](https://www.mercadopago.com.br/developers/en/solutions/payments/basic-checkout/receive-payments/)
     * [Refunds/Cancel of Payments](https://www.mercadopago.com.br/developers/en/solutions/payments/basic-checkout/refund-cancel#refund)
     * Split payments (Two cards)
     * [Subscriptions](https://www.mercadopago.com.br/developers/en/solutions/payments/basic-checkout/subscriptions/)
@@ -16,12 +16,12 @@ The module of Mercado Pago for WooCommerce is integrated with the following feat
     * [One Click Pay (Customers and Cards)](https://www.mercadopago.com.br/developers/en/solutions/payments/custom-checkout/one-click-charges/javascript/)
     [[/images/wiki3/oneclick_form.png|Installation Instructions]]
     * [Refunds/Cancel of Payments](https://www.mercadopago.com.br/developers/en/solutions/payments/custom-checkout/refund-cancel#refund)
-    * [Paid with other payment methods](https://www.mercadopago.com.br/developers/en/solutions/payments/custom-checkout/charge-with-other-methods/)
+    * [Pay with other payment methods](https://www.mercadopago.com.br/developers/en/solutions/payments/custom-checkout/charge-with-other-methods/)
     [[/images/wiki3/ticket.png|Installation Instructions]]
 
 
 * Other Features
-    * Credentials and status checking
+    * Credentials and platform status checking
     * Customizable success page
     * Installments calculator
     * Currency conversion

@@ -2,7 +2,7 @@ This feature enables you to sell signatures by using Mercado Pago recurrent paym
 
 [[/images/wiki3/subscription_checkout_config.png|Installation Instructions]]
 
-1. *Solution Header*: This part is the header, where you can enable/disable the solution;
+1. *Checkout Interface*: Here you can configure how the checkout will be shown;
 
 2. *Mercado Pago Credentials*: In this part, you should configure your credentials *Client_id* and *Client_secret*;
 

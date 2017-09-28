@@ -8,7 +8,7 @@ You have two ways to install this module: from your WordPress Store, or by downl
 
 2. Click in *Add New* button and type "Woo Mercado Pago Module" in the *Search Plugins* text field. Press Enter;
 
-3. You should find the module read to be installed. Click install. Its done!
+3. You should find the module ready to be installed. Click install. Its done!
 
 ## Manual Download
 
