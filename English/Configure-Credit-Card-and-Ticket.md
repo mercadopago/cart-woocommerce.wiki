@@ -2,7 +2,7 @@ This process will explain how to configure the module to accept payments with Ch
 
 1. On your store administration, go to *WooCommerce > Settings > Checkout* tab. In *Checkout Options*, click in *Mercado Pago - Custom Checkout*. You should get the following page:
 
-[[/images/custom_checkout.png|Installation Instructions]]
+[[/images/wiki3/custom_checkout_config.png|Installation Instructions]]
 
 2. In *Mercado Pago Credentials*, you should configure your credentials *Public Key* and *Access Token*, accordingly to your country, in the following links:
 
