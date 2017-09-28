@@ -1,4 +1,4 @@
-If you already had installed a previous version of Woo Mercado Pago Module, please follow the instructions. In same way of the installation, again you have two options: from your WordPress Store, or by downloading and manually copying the module directory.
+If you already had installed a previous version of WooCommerce Mercado Pago, please follow the instructions. In same way of the installation, again you have two options: from your WordPress Store, or by downloading and manually copying the module directory.
 
 ## Upgrade from WordPress
 
