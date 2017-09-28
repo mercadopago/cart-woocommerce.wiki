@@ -1,6 +1,6 @@
 This feature enables you to sell signatures by using Mercado Pago recurrent payments. On your store administration, go to *WooCommerce > Settings > Checkout* tab. In *Checkout Options*, click in *Mercado Pago - Subscription*. You should get the following page:
 
-[[/images/subscriptions_0.png|Installation Instructions]]
+[[/images/wiki3/subscription_checkout_config.png|Installation Instructions]]
 
 1. *Solution Header*: This part is the header, where you can enable/disable the solution;
 
@@ -19,7 +19,7 @@ This feature enables you to sell signatures by using Mercado Pago recurrent paym
 
 5. *Create a Recurrent Product*: Now, you need to create an Assignable Product. To do this, go to *Products > Products > Add Product Button*. The openned page shoud contain the following fields, in *Product Data* window:
 
-[[/images/subscriptions_1.png|Installation Instructions]]
+[[/images/wiki3/subscription_checkout_product.png|Installation Instructions]]
 
 6. *Set Product as a Signature*: Complete your product informations (name, price, images, etc), and check *Recurrent Product* checkbox. Also, you will need to fill the following fields:
 
