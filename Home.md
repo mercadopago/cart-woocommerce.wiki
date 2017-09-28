@@ -1,6 +1,6 @@
 [[/images/logo.png|Mercado Pago]]
 
-<img src="https://github.com/mercadopago/cart-woocommerce/wiki/images/wiki3/MLA.png" alt="Drawing" style="height: 48px;"/>
+<img src="https://github.com/mercadopago/cart-woocommerce/wiki/images/wiki3/MLA.png" style="width: 96px; height: 48px;"/>
 
 [[/images/wiki3/MLB.png|Mercado Pago]] [[/images/wiki3/MLC.png|Mercado Pago]] [[/images/wiki3/MCO.png|Mercado Pago]] [[/images/wiki3/MLM.png|Mercado Pago]] [[/images/wiki3/MPE.png|Mercado Pago]] [[/images/wiki3/MLU.png|Mercado Pago]] [[/images/wiki3/MLV.png|Mercado Pago]]
 
