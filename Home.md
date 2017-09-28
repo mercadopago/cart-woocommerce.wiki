@@ -1,4 +1,5 @@
 [[/images/logo.png|Mercado Pago]]
+[[/images/MLA.png|Mercado Pago]] [[/images/MLB.png|Mercado Pago]] [[/images/MLC.png|Mercado Pago]] [[/images/MCO.png|Mercado Pago]] [[/images/MLM.png|Mercado Pago]] [[/images/MPE.png|Mercado Pago]] [[/images/MLU.png|Mercado Pago]] [[/images/MLV.png|Mercado Pago]]
 
 ## Documentation in English
 
