@@ -12,7 +12,7 @@ The module of Mercado Pago for WooCommerce is integrated with the following feat
     * [One Click Pay (Customers and Cards)](https://www.mercadopago.com.br/developers/en/solutions/payments/custom-checkout/one-click-charges/javascript/)
     [[/images/wiki3/oneclick_form.png|Installation Instructions]]
     * [Refunds/Cancel of Payments](https://www.mercadopago.com.br/developers/en/solutions/payments/custom-checkout/refund-cancel#refund)
-    * [Pay with other payment methods](https://www.mercadopago.com.br/developers/en/solutions/payments/custom-checkout/charge-with-other-methods/)
+    * [Other payment methods, such as tickets](https://www.mercadopago.com.br/developers/en/solutions/payments/custom-checkout/charge-with-other-methods/)
     [[/images/wiki3/ticket.png|Installation Instructions]]
 
 * Other Features
