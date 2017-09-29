@@ -29,4 +29,4 @@
 * memory_limit maior que 256MB (512MB é o recomendado)
 
 ### SSL
-* Certificação SSL é um pré-requisito para cartões de crédito e boletos.
+* Certificação SSL é um pré-requisito para cartões de crédito e boletos (Checkout Transparente).
