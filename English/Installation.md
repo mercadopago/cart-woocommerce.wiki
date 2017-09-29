@@ -2,7 +2,7 @@ If you have already the module installed, please follow the <a href="https://git
 
 You have two options to install this module: from your WordPress Store, or by downloading and manually copying the module directory.
 
-## Install from WordPress
+### Install from WordPress
 
 1. On your store administration, go to *Plugins* option in sidebar;
 
@@ -10,7 +10,7 @@ You have two options to install this module: from your WordPress Store, or by do
 
 3. You should find the module ready to be installed. Click install. Its done!
 
-## Manual Download
+### Manual Download
 
 1. Get the module sources from a repository (<a href="https://github.com/mercadopago/cart-woocommerce/archive/master.zip">Github</a> or <a href="https://br.wordpress.org/plugins/woocommerce-mercadopago/">WordPress Plugin Directory</a>);
 
