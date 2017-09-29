@@ -1,1 +1,32 @@
-Em construção...
+### Platform Version
+* <a href="https://wordpress.org/download/">WordPress</a> 3.1.x - 4.7.x
+* <a href="https://wordpress.org/plugins/woocommerce/">WooCommerce</a> 2.6.x - 3.1.x
+
+### Environment
+* LAMP (Linux, Apache, MySQL, and PHP)
+
+### Operational System
+* Linux x86
+* x86-64
+
+### Web Server
+* <a href="https://httpd.apache.org/">Apache 2.x</a>
+
+### Hosting
+* Can override the .htaccess file
+
+### Versões PHP
+* <a href="http://php.net/">PHP</a> 5.6 ou maior, com suporte a cURL
+
+### Versões MySQL
+* <a href="http://www.mysql.com/">MySQL</a> versão 5.6 ou maior OU <a href="https://mariadb.org/">MariaDB</a> versão 10.0 ou maior
+
+### Dependência de Extensões
+* WooCommerce
+
+### Configurações Adicionais
+* safe_mode off
+* memory_limit maior que 256MB (512MB é o recomendado)
+
+### SSL
+* Certificação SSL é um pré-requisito para cartões de crédito e boletos.
