@@ -19,6 +19,7 @@ Mercado Pago integration module for WooCommerce
 * [Upgrade](https://github.com/mercadopago/cart-woocommerce/wiki/Upgrade)
 * [FAQ](https://github.com/mercadopago/cart-woocommerce/wiki/Faq-English)
 * [Technical Support](https://github.com/mercadopago/cart-woocommerce/wiki/Technical-Support)
+* [How To Contribute](https://github.com/mercadopago/cart-woocommerce/wiki/How-to-Contribute)
 
 ## Documentación en Español
 
