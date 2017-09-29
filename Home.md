@@ -18,7 +18,7 @@ Mercado Pago integration module for WooCommerce
 * [Instant Payment Notification Settings](https://github.com/mercadopago/cart-woocommerce/wiki/Instant-Payment-Notification-Settings)
 * [Upgrade](https://github.com/mercadopago/cart-woocommerce/wiki/Upgrade)
 * [FAQ](https://github.com/mercadopago/cart-woocommerce/wiki/Faq-English)
-* [Technical Support](https://github.com/mercadopago/cart-woocommerce/wiki/Support)
+* [Technical Support](https://github.com/mercadopago/cart-woocommerce/wiki/Technical-Support)
 
 ## Documentación en Español
 
@@ -38,7 +38,7 @@ Módulo de integración de Mercado Pago para WooCommerce
 * [Configuraciones de las Notificaciones Instantáneas de Pago](https://github.com/mercadopago/cart-woocommerce/wiki/Configuraciones-de-las-Notificaciones-Instantáneas-de-Pago)
 * [Actualización](https://github.com/mercadopago/cart-woocommerce/wiki/Actualización)
 * [FAQ](https://github.com/mercadopago/cart-woocommerce/wiki/FAQ-Spanish)
-* [Soporte Técnico](https://github.com/mercadopago/cart-woocommerce/wiki/Soporte)
+* [Soporte Técnico](https://github.com/mercadopago/cart-woocommerce/wiki/Soporte-Técnico)
 
 ## Documentação em Português
 
