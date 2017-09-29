@@ -4,55 +4,55 @@
 
 Mercado Pago integration module for WooCommerce
 
-* [System Requirements](https://github.com/mercadopago/cart-woocommerce/wiki/requirements)
-* [Features](https://github.com/mercadopago/cart-woocommerce/wiki/features)
-* [Installation](https://github.com/mercadopago/cart-woocommerce/wiki/installation)
-* [Upgrade](https://github.com/mercadopago/cart-woocommerce/wiki/upgrade)
+* [System Requirements](https://github.com/mercadopago/cart-woocommerce/wiki/System-Requirements)
+* [Features](https://github.com/mercadopago/cart-woocommerce/wiki/Features)
+* [Installation](https://github.com/mercadopago/cart-woocommerce/wiki/Installation)
+* [Upgrade](https://github.com/mercadopago/cart-woocommerce/wiki/Upgrade)
 * Custom Checkout
-  * [Configuring Credit Card](https://github.com/mercadopago/cart-woocommerce/wiki/configuring-credit-card)
-  * [Configuring Tickets](https://github.com/mercadopago/cart-woocommerce/wiki/configuring-ticket)
+  * [Configuring Credit Card](https://github.com/mercadopago/cart-woocommerce/wiki/Configuring-Credit-Card)
+  * [Configuring Tickets](https://github.com/mercadopago/cart-woocommerce/wiki/Configuring-Ticket)
 * Basic Checkout
-  * [Configuring Checkout by Redirect, Iframe, or LightBox](https://github.com/mercadopago/cart-woocommerce/wiki/configuring-checkout-redirect-iframe-lightbox)
-  * [Configuring Mercado Envios](https://github.com/mercadopago/cart-woocommerce/wiki/configuring-mercado-envios)
-  * [Configuring Subscriptions](https://github.com/mercadopago/cart-woocommerce/wiki/configuring-subscriptions)
-* [Instant Payment Notification Settings](https://github.com/mercadopago/cart-woocommerce/wiki/instant-payment-notification-settings)
-* [FAQ](https://github.com/mercadopago/cart-woocommerce/wiki/faq)
-* [Technical Support](https://github.com/mercadopago/cart-woocommerce/wiki/support)
+  * [Configuring Checkout by Redirect, Iframe, or LightBox](https://github.com/mercadopago/cart-woocommerce/wiki/Configuring-Checkout-Redirect-Iframe-Lightbox)
+  * [Configuring Mercado Envios](https://github.com/mercadopago/cart-woocommerce/wiki/Configuring-Mercado-Envios)
+  * [Configuring Subscriptions](https://github.com/mercadopago/cart-woocommerce/wiki/Configuring-Subscriptions)
+* [Instant Payment Notification Settings](https://github.com/mercadopago/cart-woocommerce/wiki/Instant-Payment-Notification-Settings)
+* [FAQ](https://github.com/mercadopago/cart-woocommerce/wiki/Faq-English)
+* [Technical Support](https://github.com/mercadopago/cart-woocommerce/wiki/Support)
 
 ## Documentación en Español
 
 Módulo de integración de Mercado Pago para WooCommerce
 
-* [Requisitos del Sistema](https://github.com/mercadopago/cart-woocommerce/wiki/requirements-es)
-* [Funcionalidad](https://github.com/mercadopago/cart-woocommerce/wiki/features-es)
-* [Instalación](https://github.com/mercadopago/cart-woocommerce/wiki/installation-es)
-* [Actualización](https://github.com/mercadopago/cart-woocommerce/wiki/upgrade-es)
+* [Requisitos del Sistema](https://github.com/mercadopago/cart-woocommerce/wiki/Requisitos-del-Sistema)
+* [Funcionalidad](https://github.com/mercadopago/cart-woocommerce/wiki/Funcionalidad)
+* [Instalación](https://github.com/mercadopago/cart-woocommerce/wiki/Instalación)
+* [Actualización](https://github.com/mercadopago/cart-woocommerce/wiki/Actualización)
 * Checkout Personalizado
-  * [Configurando la Tarjeta de Crédito](https://github.com/mercadopago/cart-woocommerce/wiki/configuring-credit-card-es)
-  * [Configurando los Tickets](https://github.com/mercadopago/cart-woocommerce/wiki/configuring-ticket-es)
+  * [Configurando la Tarjeta de Crédito](https://github.com/mercadopago/cart-woocommerce/wiki/Configurando-la-Tarjeta-de-Crédito)
+  * [Configurando los Tickets](https://github.com/mercadopago/cart-woocommerce/wiki/Configurando-los-Tickets)
 * Checkout Básico
-  * [Configurando el Checkout por Redirect, Iframe o LightBox](https://github.com/mercadopago/cart-woocommerce/wiki/configuring-checkout-redirect-iframe-lightbox-es)
-  * [Configurando el Mercado Envios](https://github.com/mercadopago/cart-woocommerce/wiki/configuring-mercado-envios-es)
-  * [Configurando las Suscripciones](https://github.com/mercadopago/cart-woocommerce/wiki/configuring-subscriptions-es)
-* [Configuraciones de las Notificaciones Instantáneas de Pago](https://github.com/mercadopago/cart-woocommerce/wiki/instant-payment-notification-settings-es)
-* [FAQ](https://github.com/mercadopago/cart-woocommerce/wiki/faq-es)
-* [Soporte Técnico](https://github.com/mercadopago/cart-woocommerce/wiki/support-es)
+  * [Configurando el Checkout por Redirect, Iframe o LightBox](https://github.com/mercadopago/cart-woocommerce/wiki/Configurando-el-Checkout-por-Redirect,-Iframe-o-LightBox)
+  * [Configurando el Mercado Envios](https://github.com/mercadopago/cart-woocommerce/wiki/Configurando-el-Mercado-Envios)
+  * [Configurando las Suscripciones](https://github.com/mercadopago/cart-woocommerce/wiki/Configurando-las-Suscripciones)
+* [Configuraciones de las Notificaciones Instantáneas de Pago](https://github.com/mercadopago/cart-woocommerce/wiki/Configuraciones-de-las-Notificaciones-Instantáneas-de-Pago)
+* [FAQ](https://github.com/mercadopago/cart-woocommerce/wiki/FAQ-Spanish)
+* [Soporte Técnico](https://github.com/mercadopago/cart-woocommerce/wiki/Soporte)
 
 ## Documentação em Português
 
 Módulo de integração do Mercado Pago para WooCommerce
 
-* [Requisitos de Sistema](https://github.com/mercadopago/cart-woocommerce/wiki/requirements-pt)
-* [Funcionalidades](https://github.com/mercadopago/cart-woocommerce/wiki/features-pt)
-* [Instalação](https://github.com/mercadopago/cart-woocommerce/wiki/installation-pt)
-* [Atualização](https://github.com/mercadopago/cart-woocommerce/wiki/upgrade-pt)
+* [Requisitos de Sistema](https://github.com/mercadopago/cart-woocommerce/wiki/Requisitos-de-Sistema)
+* [Funcionalidades](https://github.com/mercadopago/cart-woocommerce/wiki/Funcionalidades)
+* [Instalação](https://github.com/mercadopago/cart-woocommerce/wiki/Instalação)
+* [Atualização](https://github.com/mercadopago/cart-woocommerce/wiki/Atualização)
 * Checkout Transparente
-  * [Configurando o Cartão de Crédito](https://github.com/mercadopago/cart-woocommerce/wiki/configuring-credit-card-pt)
-  * [Configurando os Boletos](https://github.com/mercadopago/cart-woocommerce/wiki/configuring-ticket-pt)
+  * [Configurando o Cartão de Crédito](https://github.com/mercadopago/cart-woocommerce/wiki/Configurando-o-Cartão-de-Crédito)
+  * [Configurando os Boletos](https://github.com/mercadopago/cart-woocommerce/wiki/Configurando-os-Boletos)
 * Checkout Básico
-  * [Configurando o Checkout por Redirect, Iframe, ou LightBox](https://github.com/mercadopago/cart-woocommerce/wiki/configuring-checkout-redirect-iframe-lightbox-pt)
-  * [Configurando o Mercado Envios](https://github.com/mercadopago/cart-woocommerce/wiki/configuring-mercado-envios-pt)
-  * [Configurando as Assinaturas](https://github.com/mercadopago/cart-woocommerce/wiki/configuring-subscriptions-pt)
-* [Configurações das Notificações Instantâneas de Pagamento](https://github.com/mercadopago/cart-woocommerce/wiki/instant-payment-notification-settings-pt)
-* [FAQ](https://github.com/mercadopago/cart-woocommerce/wiki/faq-pt)
-* [Suporte Técnico](https://github.com/mercadopago/cart-woocommerce/wiki/support-pt)
+  * [Configurando o Checkout por Redirect, Iframe, ou LightBox](https://github.com/mercadopago/cart-woocommerce/Configurando-o-Checkout-por-Redirect,-Iframe,-ou-LightBox)
+  * [Configurando o Mercado Envios](https://github.com/mercadopago/cart-woocommerce/wiki/Configurando-o-Mercado-Envios)
+  * [Configurando as Assinaturas](https://github.com/mercadopago/cart-woocommerce/wiki/Configurando-as-Assinaturas)
+* [Configurações das Notificações Instantâneas de Pagamento](https://github.com/mercadopago/cart-woocommerce/wiki/Configurações-das-Notificações-Instantâneas-de-Pagamento)
+* [FAQ](https://github.com/mercadopago/cart-woocommerce/wiki/FAQ-Portuguese)
+* [Suporte Técnico](https://github.com/mercadopago/cart-woocommerce/wiki/Suporte-Técnico)
