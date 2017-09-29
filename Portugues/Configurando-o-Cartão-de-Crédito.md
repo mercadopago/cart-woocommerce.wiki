@@ -10,7 +10,7 @@ Como o checkout é mostrado.
   * *Descrição*: Esta é a descrição da opção de pagamento que será mostrada aos seus clientes.
 
 ### Opções de Pagamento
-Como as opções de pagamento se comportam.
+Como a opção de pagamento se comporta.
   * *Cupons*: Permitir cupom de campanhas para descontos
   * *Modo Binário*: Ao cobrar um cartão de crédito, apenas o status [aprovado] ou [rejeitado] será tomado;
   * *Desconto por Gateway*: Dá um desconto percentual para seus clientes caso eles usem cartões de crédito como método de pagamento.
