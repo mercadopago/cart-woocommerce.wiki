@@ -27,7 +27,7 @@ Módulo de integración de Mercado Pago para WooCommerce
 * [Requisitos del Sistema](https://github.com/mercadopago/cart-woocommerce/wiki/Requisitos-del-Sistema)
 * [Funcionalidad](https://github.com/mercadopago/cart-woocommerce/wiki/Funcionalidad)
 * [Instalación](https://github.com/mercadopago/cart-woocommerce/wiki/Instalación)
-* [Configuraciones Generales de Mercado Pago](https://github.com/mercadopago/cart-woocommerce/wiki/Configuraciones Generales-de-Mercado-Pago)
+* [Configuraciones Generales de Mercado Pago](https://github.com/mercadopago/cart-woocommerce/wiki/Configuraciones-Generales-de-Mercado-Pago)
 * Checkout Personalizado
   * [Configurando la Tarjeta de Crédito](https://github.com/mercadopago/cart-woocommerce/wiki/Configurando-la-Tarjeta-de-Crédito)
   * [Configurando los Tickets](https://github.com/mercadopago/cart-woocommerce/wiki/Configurando-los-Tickets)
