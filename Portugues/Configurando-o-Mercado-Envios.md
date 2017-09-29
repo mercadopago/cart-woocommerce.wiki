@@ -13,7 +13,7 @@ Para usar o Mercado Envios, você precisa que ele seja configurado como método 
 2. Clique em *ver* da zona criada.<br>[[/images/me_1.png|Mercado Envios 1]]
 3. Clique em *Adicionar método de envio* e selecione *Mercado Envios - Normal* ou *Mercado Envios - Express*. Este processo deve ser repetido duas vezes, até que as opções "normal" e "express" estejam selecionadas.<br>[[/images/me_2.png|Mercado Envios 2]]
 4. Você pode configurar também as opções *Envio Gratuito* e/ou mostrar o *Tempo de Entrega* estimado no cálculo de envio.<br>[[/images/me_3.png|Mercado Envios 3]]
-5. O Mercado Envios está pronto para uso, mas não se esqueça de habilitar o *Checkout Básico* para a correta operação do *Mercado Envios*.
+5. O Mercado Envios está pronto para uso, mas não se esqueça de habilitar o *Checkout Básico* para a correta operação do *Mercado Envios* e de informar as medidas do seu produto.<br>[[/images/me_4.png|Mercado Envios 4]]
 
 > IMPORTANTE 1: Sua conta do Mercado Pago precisa ser uma *Seller Account*;
 
