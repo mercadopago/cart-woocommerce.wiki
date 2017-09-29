@@ -23,7 +23,7 @@ How checkout navigations will behave.
 How the payment option behaves.
   * *Discount by Gateway*: Gives a percentual discount for your customers if they use Credit Cards as payment method.
 
-## Creating an Assignable Product
+# Creating an Assignable Product
 A subscription needs a special kind of product, that will be sold periodically. You can configure a product to be assignable following bellow steps:
 
 1. Go to *Products > Products > Add Product Button*. The opened page should contain the product details and fields in *Product Data* window.<br>[[/images/wiki3/subscription_checkout_product.png|Installation Instructions]]
