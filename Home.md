@@ -4,7 +4,7 @@
 
 Mercado Pago integration module for WooCommerce
 
-* [Requirements](https://github.com/mercadopago/cart-woocommerce/wiki/requirements)
+* [System Requirements](https://github.com/mercadopago/cart-woocommerce/wiki/requirements)
 * [Features](https://github.com/mercadopago/cart-woocommerce/wiki/features)
 * [Installation](https://github.com/mercadopago/cart-woocommerce/wiki/installation)
 * [Upgrade](https://github.com/mercadopago/cart-woocommerce/wiki/upgrade)
@@ -23,7 +23,7 @@ Mercado Pago integration module for WooCommerce
 
 Módulo de integración de Mercado Pago para WooCommerce
 
-* [Requisitos](https://github.com/mercadopago/cart-woocommerce/wiki/requirements-es)
+* [Requisitos del Sistema](https://github.com/mercadopago/cart-woocommerce/wiki/requirements-es)
 * [Funcionalidad](https://github.com/mercadopago/cart-woocommerce/wiki/features-es)
 * [Instalación](https://github.com/mercadopago/cart-woocommerce/wiki/installation-es)
 * [Actualización](https://github.com/mercadopago/cart-woocommerce/wiki/upgrade-es)
@@ -42,7 +42,7 @@ Módulo de integración de Mercado Pago para WooCommerce
 
 Módulo de integração do Mercado Pago para WooCommerce
 
-* [Requisitos](https://github.com/mercadopago/cart-woocommerce/wiki/requirements-pt)
+* [Requisitos de Sistema](https://github.com/mercadopago/cart-woocommerce/wiki/requirements-pt)
 * [Funcionalidades](https://github.com/mercadopago/cart-woocommerce/wiki/features-pt)
 * [Instalação](https://github.com/mercadopago/cart-woocommerce/wiki/installation-pt)
 * [Atualização](https://github.com/mercadopago/cart-woocommerce/wiki/upgrade-pt)
