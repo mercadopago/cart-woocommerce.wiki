@@ -6,15 +6,15 @@ You have two options to install this module: from your WordPress Store, or by do
 
 1. On your store administration, go to *Plugins* option in sidebar;
 
-2. Click in *Add New* button and type "Woo Mercado Pago Module" in the *Search Plugins* text field. Press Enter;
+2. Click in *Add New* button and type "WooCommerce MercadoPago" in the *Search Plugins* text field. Press Enter;
 
 3. You should find the module ready to be installed. Click install. Its done!
 
 ## Manual Download
 
-1. Get the module sources from a repository (<a href="https://github.com/mercadopago/cart-woocommerce/archive/master.zip">Github</a> or <a href="https://br.wordpress.org/plugins/woo-mercado-pago-module/">WordPress Plugin Directory</a>);
+1. Get the module sources from a repository (<a href="https://github.com/mercadopago/cart-woocommerce/archive/master.zip">Github</a> or <a href="https://br.wordpress.org/plugins/woocommerce-mercadopago/">WordPress Plugin Directory</a>);
 
-2. Unzip the folder and find "woo-mercado-pago-module" directory;
+2. Unzip the folder and find "woocommerce-mercadopago" directory;
 
 3. Copy "woo-mercado-pago-module" directory to *[WordPressRootDirectory]/wp-content/plugins/* directory. Its done!
 
