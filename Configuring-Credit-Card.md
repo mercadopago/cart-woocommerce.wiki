@@ -8,6 +8,7 @@ This page will explain how to configure the module to accept payments with Credi
   * *Title*: This is the title of the payment option that will be shown to your customers;
   * *Description*: This is the description of the payment option that will be shown to your customers;
   * *Coupons*: Enable coupon of campaigns for discounts;
-  * *Binary Mode*: When charging a credit card, only [approved] or [reject] status will be taken.
+  * *Binary Mode*: When charging a credit card, only [approved] or [reject] status will be taken;
+  * *Discount by Gateway*: Gives a percentual discount for your customers if they use Credit Cards as payment method.
 
 3. Very good! The Credit Card of Custom Checkout has been configured and enabled successfully!
