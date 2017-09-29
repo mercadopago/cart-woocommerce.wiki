@@ -9,7 +9,7 @@ Now, in the sidebar of WordPress, click in *Settings > Mercado Pago* option. You
 This window shows the main settings of WooCommerce MercadoPago plugin, where you can check and configure the following:
 
 ### Plugin Status and Payment Options
-The upper part of the window. Shows platform statuses and system consistency to use this plugin. Also, there are buttons that server as shortcuts for the payment gateways that are offered. It is a good idea to have all the field with a green-checked icon.
+Is the upper part of the window. Shows platform statuses and system consistency to use this plugin. Also, there are buttons that serves as shortcuts for the payment gateways that are offered. It is a good idea to have all the field with a green-checked icon.
 
 ### Basic Checkout & Subscriptions
   * Here you should place your *Client Id* and *Client Secret* keys, the credentials that uniquely identifies you in Mercado Pago. *Client Id* and *Client Secret* are used for Basic Checkout and Subscriptions payment methods; 
