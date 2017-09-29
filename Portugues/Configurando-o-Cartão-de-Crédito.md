@@ -2,7 +2,7 @@ Esta página explicará como configurar o módulo para aceitar pagamentos com o 
 
 [[/images/wiki3/custom_checkout_config.png|Custom Checkout Config]]
 
-Se você configurou adequadamente suas credenciais em <a href="https://github.com/mercadopago/cart-woocommerce/wiki/Configurações-Gerais-do-Mercado-Pago">Configurações Gerais do Mercado Pago</a>, então você pode agora customizar seu Checkout por cartão de crédito:
+Se você configurou adequadamente suas credenciais em <a href="https://github.com/mercadopago/cart-woocommerce/wiki/Configurações-Gerais-do-Mercado-Pago">Configurações Gerais do Mercado Pago</a>, então você pode agora customizar seu checkout por cartão de crédito:
 
 ### Interface do Checkout
 Como o checkout é mostrado.
