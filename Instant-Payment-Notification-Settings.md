@@ -1,7 +1,6 @@
 Instant Payment Notifications (IPN) is a mechanism that enables your store to receive messages from Mercado Pago server about the status of a given payment. In this plugin, you don't need to worry about IPN configuration as it is already implemented and configured for you. There are only a few considerations to take in view:
 
-## Testing Your IPN/Webhooks and Server Communication
-
+### Testing Your IPN/Webhooks and Server Communication
 Basic Checkout, Custom Checkout, and Tickets have their gateway settings page informing you about the used URL. It is only for informative and testing purposes. To test if your store is properly receiving IPN messages, you can do the following:
 
 1. In your store administration, access *WooCommerce > Settings > Checkout* and then, in the listed gateway options, select the Mercado Pago gateway that you want to test (Basic Checkout, Custom Checkout, or Tickets);
@@ -15,7 +14,6 @@ Basic Checkout, Custom Checkout, and Tickets have their gateway settings page in
 3. Insert the URL in the field and click in *save* button. You'll get a message notifying you if Mercado Pago properly accessed your server and received a valid response. If everthing is OK you should get a confirmation message.
 
 ## Configuring IPN for Subscriptions
-
 Subscriptions is the only gateway that you must configure IPN to properly receive notifications in your server. To configure it, do as follow:
 
 1. In your store administration, access *WooCommerce > Settings > Checkout* and then, in the listed gateway options, select *Mercado Pago - Subscriptions gateway*;
