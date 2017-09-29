@@ -1,33 +1,37 @@
-This feature enables you to sell signatures by using Mercado Pago recurrent payments. On your store administration, go to *WooCommerce > Settings > Checkout* tab. In *Checkout Options*, click in *Mercado Pago - Subscription*. You should get the following page:
+This page will explain how to configure the module to accept subscriptions paid with recurrent payments. On your store administration, go to *WooCommerce > Settings > Checkout* tab. In *Checkout Options*, click in *Mercado Pago - Subscription*. You should get the following page:
 
-[[/images/wiki3/subscription_checkout_config.png|Installation Instructions]]
+[[/images/wiki3/subscription_checkout_config.png|Subscription Checkout Config]]
 
-1. *Checkout Interface*: Here you can configure how the checkout will be shown;
+If you have properly configured your credentials in <a href="https://github.com/mercadopago/cart-woocommerce/wiki/General-Mercado-Pago-Settings">General Mercado Pago Settings</a>, then you can now customize your credit card checkout:
 
-2. *Mercado Pago Credentials*: In this part, you should configure your credentials *Client_id* and *Client_secret*;
+### Checkout Interface
+How checkout is shown.
+  * *Title*: This is the title of the payment option that will be shown to your customers;
+  * *Description*: This is the description of the payment option that will be shown to your customers;
+  * *Integration Method*: How your customers will interact with Mercado Pago to pay their orders;
+  * *iFrame Width*: The width, in pixels, of the iFrame (used only with iFrame Integration Method);
+  * *iFrame Height*: The height, in pixels, of the iFrame (used only with iFrame Integration Method).
 
-    Remember that you can obtain your *Client_id* and *Client_secret*, accordingly to your country, in the following links:
+### Checkout Navigation
+How checkout navigations will behave.
+  * *Instant Payment Notification (IPN) URL*: In this part, you can check your IPN URL, where you will get notified about payment updates. For this solution, you need to configure the Instant Payment Notification (IPN) URL. Take note of your URL, click in link of your country and place the URL in the asked field. Then save it;
+  * *Success URL*: Customize a URL to be redirected when a payment is approved. Let blank to redirect to the store;
+  * *Failure URL*: Customize a URL to be redirected when a payment has failed. Let blank to redirect to the store;
+  * *Pending URL*: Customize a URL to be redirected when a payment is pending. Let blank to redirect to the store.
 
-    * Argentina: https://www.mercadopago.com/mla/account/credentials?type=basic
-    * Brazil: https://www.mercadopago.com/mlb/account/credentials?type=basic
-    * Mexico: https://www.mercadopago.com/mlm/account/credentials?type=basic
+### Payment Options
+How the payment option behaves.
+  * *Discount by Gateway*: Gives a percentual discount for your customers if they use Credit Cards as payment method.
 
+### Creating an Assignable Product
+A subscription needs a special kind of product, that will be sold periodically. You can configure a product to be assignable following bellow steps:
 
-3. *Instant Payment Notification (IPN) URL*: In this part, you can check your IPN URL, where you will get notified about payment updates. For this solution, you need to configure the Instant Payment Notification (IPN) URL. Don't forget it!
+1. Go to *Products > Products > Add Product Button*. The opened page should contain the product details and fields in *Product Data* window.<br>[[/images/wiki3/subscription_checkout_product.png|Installation Instructions]]
+2. Complete your product informations (name, price, images, etc), and then check *Recurrent Product* checkbox.
+3. Fill the information fields for the subscription: *Frequency* (frequency of which the charges will be made to your customer), *Frequency Type* (frequency type can be in [Days] or [Months]), and *End Date* (date that the signature should end).
 
-4. *Subscription Options*: This part allows you to customize your general subscription fields;
+### Consideration
+There are a few important points about Subscription:
 
-5. *Create a Recurrent Product*: Now, you need to create an Assignable Product. To do this, go to *Products > Products > Add Product Button*. The openned page shoud contain the following fields, in *Product Data* window:
-
-[[/images/wiki3/subscription_checkout_product.png|Installation Instructions]]
-
-6. *Set Product as a Signature*: Complete your product informations (name, price, images, etc), and check *Recurrent Product* checkbox. Also, you will need to fill the following fields:
-
-    * *Frequency*: This is the frequency of which the charges will be made to your customer;<br />
-    * *Frequency Type*: The frequency type can be in [Days] or [Months];<br />
-    * *End Date*: The date that the signature should end.
-
-7. *Considerations*: There are a few important points about Subscription:
-
-    * A subscription should be unique in the customer cart. Customers can only sign a product each time, and it can't be mixed with other non-assignable products;
-    * This solution uses a custom product type called *Recurrent Product*.
+  * A subscription should be unique in the customer cart. Customers can only sign a product each time, and it can't be mixed with other non-assignable products;
+  * This solution uses a custom product type called *Recurrent Product*.
