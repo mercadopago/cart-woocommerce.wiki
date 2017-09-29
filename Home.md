@@ -12,7 +12,7 @@ Mercado Pago integration module for WooCommerce
   * [Configuring Credit Card](https://github.com/mercadopago/cart-woocommerce/wiki/Configuring-Credit-Card)
   * [Configuring Tickets](https://github.com/mercadopago/cart-woocommerce/wiki/Configuring-Ticket)
 * Basic Checkout
-  * [Configuring Checkout by Redirect, Iframe, or LightBox](https://github.com/mercadopago/cart-woocommerce/wiki/Configuring-Checkout-Redirect-Iframe-Lightbox)
+  * [Configuring Checkout by Redirect, Iframe, or LightBox](https://github.com/mercadopago/cart-woocommerce/wiki/Configuring-Checkout-by-Redirect,-Iframe,-or-Lightbox)
   * [Configuring Mercado Envios](https://github.com/mercadopago/cart-woocommerce/wiki/Configuring-Mercado-Envios)
   * [Configuring Subscriptions](https://github.com/mercadopago/cart-woocommerce/wiki/Configuring-Subscriptions)
 * [Instant Payment Notification Settings](https://github.com/mercadopago/cart-woocommerce/wiki/Instant-Payment-Notification-Settings)
