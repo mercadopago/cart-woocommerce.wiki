@@ -49,7 +49,7 @@ Módulo de integração do Mercado Pago para WooCommerce
 * Checkout Transparente
   * [Configurando o Cartão de Crédito](https://github.com/mercadopago/cart-woocommerce/wiki/configuring-credit-card-pt)
   * [Configurando os Boletos](https://github.com/mercadopago/cart-woocommerce/wiki/configuring-ticket-pt)
-* Basic Checkout
+* Checkout Básico
   * [Configurando o Checkout por Redirect, Iframe, ou LightBox](https://github.com/mercadopago/cart-woocommerce/wiki/configuring-checkout-redirect-iframe-lightbox-pt)
   * [Configurando o Mercado Envios](https://github.com/mercadopago/cart-woocommerce/wiki/configuring-mercado-envios-pt)
   * [Configurando as Assinaturas](https://github.com/mercadopago/cart-woocommerce/wiki/configuring-subscriptions-pt)
