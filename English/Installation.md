@@ -16,6 +16,6 @@ You have two options to install this module: from your WordPress Store, or by do
 
 2. Unzip the folder and find "woocommerce-mercadopago" directory;
 
-3. Copy "woo-mercado-pago-module" directory to *[WordPressRootDirectory]/wp-content/plugins/* directory. Its done!
+3. Copy "woocommerce-mercadopago" directory to *[WordPressRootDirectory]/wp-content/plugins/* directory. Its done!
 
 > HINT: To confirm that your module is really installed, you can click in *Plugins* item in the store administration menu, and check your just installed module. Just click *enable* to activate it and you should receive the message "Plugin enabled." as a notice in your WordPress.
