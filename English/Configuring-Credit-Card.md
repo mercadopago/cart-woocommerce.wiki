@@ -7,7 +7,7 @@ If you have properly configured your credentials in <a href="https://github.com/
 ### Checkout Interface
 How checkout is shown.
   * *Title*: This is the title of the payment option that will be shown to your customers;
-  * *Description*: This is the description of the payment option that will be shown to your customers;
+  * *Description*: This is the description of the payment option that will be shown to your customers.
 
 ### Payment Options
 How the payment option behaves.
