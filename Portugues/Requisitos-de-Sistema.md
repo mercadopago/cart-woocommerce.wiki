@@ -1,19 +1,19 @@
-### Platform Version
+### Versões de Plataforma
 * <a href="https://wordpress.org/download/">WordPress</a> 3.1.x - 4.7.x
 * <a href="https://wordpress.org/plugins/woocommerce/">WooCommerce</a> 2.6.x - 3.1.x
 
-### Environment
-* LAMP (Linux, Apache, MySQL, and PHP)
+### Ambiente
+* LAMP (Linux, Apache, MySQL, e PHP)
 
-### Operational System
+### Sistema Operacional
 * Linux x86
 * x86-64
 
-### Web Server
+### Servidor Web
 * <a href="https://httpd.apache.org/">Apache 2.x</a>
 
-### Hosting
-* Can override the .htaccess file
+### Hospedagem
+* Deve poder sobrescrever o arquivo .htaccess
 
 ### Versões PHP
 * <a href="http://php.net/">PHP</a> 5.6 ou maior, com suporte a cURL
