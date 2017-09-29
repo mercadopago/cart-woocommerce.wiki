@@ -14,7 +14,7 @@ How checkout is shown.
 
 ### Checkout Navigation
 How checkout navigations will behave.
-  * *Instant Payment Notification (IPN) URL*: In this part, you can check your IPN URL, where you will get notified about payment updates. For this solution, you need to configure the Instant Payment Notification (IPN) URL. Take note of your URL, click in link of your country and place the URL in the asked field. Then save it;
+  * *Instant Payment Notification (IPN) URL*: In this part, you can check your IPN URL, where you will get notified about payment updates. For this solution, you need to configure an IPN URL in your Mercado Pago account. Take note of your URL, click in link of your country and place the URL in the asked field. Then save it;
   * *Success URL*: Customize a URL to be redirected when a payment is approved. Let blank to redirect to the store;
   * *Failure URL*: Customize a URL to be redirected when a payment has failed. Let blank to redirect to the store;
   * *Pending URL*: Customize a URL to be redirected when a payment is pending. Let blank to redirect to the store.
@@ -23,7 +23,7 @@ How checkout navigations will behave.
 How the payment option behaves.
   * *Discount by Gateway*: Gives a percentual discount for your customers if they use Credit Cards as payment method.
 
-### Creating an Assignable Product
+## Creating an Assignable Product
 A subscription needs a special kind of product, that will be sold periodically. You can configure a product to be assignable following bellow steps:
 
 1. Go to *Products > Products > Add Product Button*. The opened page should contain the product details and fields in *Product Data* window.<br>[[/images/wiki3/subscription_checkout_product.png|Installation Instructions]]
