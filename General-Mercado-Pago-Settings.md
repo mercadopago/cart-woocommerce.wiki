@@ -1,6 +1,6 @@
 This page will explain how to configure general Mercado Pago settings for this module. First of all, make sure that WooCommerce MercadoPago plugin is enabled, by clicking in *Plugins* item on the WordPress sidebar, as shown bellow:
 
-[[/images/wiki3/plugin_menu.png|]]
+[[/images/wiki3/plugins_menu.png|]]
 
 Now, in the sidebar of WordPress, click in *Settings > Mercado Pago* option. You should get the following page:
 
