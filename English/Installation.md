@@ -1,6 +1,6 @@
 If you have already the module installed, please follow the <a href="https://github.com/mercadopago/cart-woocommerce/wiki/Upgrade">Upgrade Instructions</a> first.
 
-You have two ways to install this module: from your WordPress Store, or by downloading and manually copying the module directory.
+You have two options to install this module: from your WordPress Store, or by downloading and manually copying the module directory.
 
 ## Install from WordPress
 
