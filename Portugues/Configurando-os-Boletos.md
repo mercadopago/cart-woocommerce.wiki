@@ -10,7 +10,7 @@ Como o checkout é mostrado.
   * *Descrição*: Esta é a descrição da opção de pagamento que será mostrada aos seus clientes.
 
 ### Opções de Pagamento
-Como as opções de pagamento se comportam.
+Como a opção de pagamento se comporta.
   * *Cupons*: Permitir cupom de campanhas para descontos
   * *Redução de Estoque*: Reduza o estoque quando o pedido é criado em vez de quando o pagamento é feito;
   * *Desconto por Gateway*: Dá um desconto percentual para seus clientes caso eles usem boletos como método de pagamento.
