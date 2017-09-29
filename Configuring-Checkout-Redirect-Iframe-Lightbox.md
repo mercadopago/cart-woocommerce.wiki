@@ -1,29 +1,25 @@
-This process will explain how to configure the module to accept payments with Basic Checkout in Redirect, Iframe or Lightbox:
-
-1. On your store administration, go to *WooCommerce > Settings > Checkout* tab. In *Checkout Options*, click in *Mercado Pago - Basic Checkout*. You should get the following page:
+This page will explain how to configure the module to accept payments with Basic Checkout in Redirect, Iframe or Lightbox. On your store administration, go to *WooCommerce > Settings > Checkout* tab. In *Checkout Options*, click in *Mercado Pago - Basic Checkout*. You should get the following page:
 
 [[/images/wiki3/basic_checkout_config.png|Installation Instructions]]
 
-2. In *Mercado Pago Credentials*, you should configure your credentials *Client_id* and *Client_secret*. Remember that you can obtain your *Client_id* and *Client_secret*, accordingly to your country, in the following links:
+If you have properly configured your credentials in <a href="https://github.com/mercadopago/cart-woocommerce/wiki/General-Mercado-Pago-Settings">General Mercado Pago Settings</a>, then you can now customize your ticket checkout:
 
-    * Argentina: [https://www.mercadopago.com/mla/account/credentials?type=basic](https://www.mercadopago.com/mla/account/credentials?type=basic)
-    * Brazil: [https://www.mercadopago.com/mlb/account/credentials?type=basic](https://www.mercadopago.com/mlb/account/credentials?type=basic)
-    * Chile: [https://www.mercadopago.com/mlc/account/credentials?type=basic](https://www.mercadopago.com/mlc/account/credentials?type=basic)
-    * Colombia: [https://www.mercadopago.com/mco/account/credentials?type=basic](https://www.mercadopago.com/mco/account/credentials?type=basic)
-    * Mexico: [https://www.mercadopago.com/mlm/account/credentials?type=basic](https://www.mercadopago.com/mlm/account/credentials?type=basic)
-    * Uruguay: [https://www.mercadopago.com/mlu/account/credentials?type=basic](https://www.mercadopago.com/mlu/account/credentials?type=basic)
-    * Venezuela: [https://www.mercadopago.com/mlv/account/credentials?type=basic](https://www.mercadopago.com/mlv/account/credentials?type=basic)
-    * Peru: [https://www.mercadopago.com/mpe/account/credentials?type=basic](https://www.mercadopago.com/mpe/account/credentials?type=basic)
+### Checkout Interface
+How checkout is shown.
+  * *Title*: This is the title of the payment option that will be shown to your customers;
+  * *Description*: This is the description of the payment option that will be shown to your customers;
+  * *Integration Method*: How your customers will interact with Mercado Pago to pay their orders;
+  * *iFrame Width*: The width, in pixels, of the iFrame (used only with iFrame Integration Method);
+  * *iFrame Height*: The height, in pixels, of the iFrame (used only with iFrame Integration Method).
 
-3. With your credentials filled and with a proper identification of your account, you can now customize your general checkout fields:
+### Checkout Navigation
+  * *Auto Return*: If set, the platform will return to your store when the payment is approved;
+  * *Success URL*: Customize a URL to be redirected when a payment is approved. Let blank to redirect to the store;
+  * *Failure URL*: Customize a URL to be redirected when a payment has failed. Let blank to redirect to the store;
+  * *Pending URL*: Customize a URL to be redirected when a payment is pending. Let blank to redirect to the store.
 
-    * *Title*: This is the title of the payment option that will be shown to your customers;<br />
-    * *Description*: This is the description of the payment option that will be shown to your customers;<br />
-    * *Store Category*: Sets up the category of the store;<br />
-    * *Store Identificator*: A prefix to identify your store, when you have multiple stores for only one Mercado Pago account;<br />
-    * *Integration Method*: How your customers will interact with Mercado Pago to pay their orders;<br />
-    * *iFrame Width*: The width, in pixels, of the iFrame (used only with iFrame Integration Method);<br />
-    * *iFrame Height*: The height, in pixels, of the iFrame (used only with iFrame Integration Method);<br />
-    * *Auto Return*: If set, the platform will return to your store when the payment is approved.
-
-4.  Very good! The Basic Checkout with Credit Card and Ticket has been configured and enable successfully!
+### Payment Options
+  * *Max Installments*: The maximum installments allowed for your customers;
+  * *Exclude Payment Methods*: Select the payment methods that you want to not work with Mercado Pago;
+  * *Discount by Gateway*: Gives a percentual discount for your customers if they use Credit Cards as payment method;
+  * *Two Cards Mode*: Enable this to let your customers pay with two different cards.
