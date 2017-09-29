@@ -13,12 +13,14 @@ How checkout is shown.
   * *iFrame Height*: The height, in pixels, of the iFrame (used only with iFrame Integration Method).
 
 ### Checkout Navigation
+How checkout navigations will behave.
   * *Auto Return*: If set, the platform will return to your store when the payment is approved;
   * *Success URL*: Customize a URL to be redirected when a payment is approved. Let blank to redirect to the store;
   * *Failure URL*: Customize a URL to be redirected when a payment has failed. Let blank to redirect to the store;
   * *Pending URL*: Customize a URL to be redirected when a payment is pending. Let blank to redirect to the store.
 
 ### Payment Options
+How the payment option behaves.
   * *Max Installments*: The maximum installments allowed for your customers;
   * *Exclude Payment Methods*: Select the payment methods that you want to not work with Mercado Pago;
   * *Discount by Gateway*: Gives a percentual discount for your customers if they use Credit Cards as payment method;
