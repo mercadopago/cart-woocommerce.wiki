@@ -2,7 +2,6 @@ The module of Mercado Pago for WooCommerce is integrated with the following feat
 
 ### [Basic Checkout (Redirect, Iframe or Lightbox)](https://www.mercadopago.com.br/developers/en/solutions/payments/basic-checkout/receive-payments/)
 * Mercado Pago Pre-Builded Interfaces
-
 [[/images/wiki3/basic_checkout_payment.png|Basic Checkout]]
 
 * [Refunds/Cancel of Payments](https://www.mercadopago.com.br/developers/en/solutions/payments/basic-checkout/refund-cancel#refund)
