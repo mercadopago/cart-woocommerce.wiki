@@ -13,7 +13,7 @@ Basic Checkout, Custom Checkout, and Tickets have their gateway settings page in
 
 3. Insert the URL in the field and click in *save* button. You'll get a message notifying you if Mercado Pago properly accessed your server and received a valid response. If everthing is OK you should get a confirmation message.
 
-## Configuring IPN for Subscriptions
+### Configuring IPN for Subscriptions
 Subscriptions is the only gateway that you must configure IPN to properly receive notifications in your server. To configure it, do as follow:
 
 1. In your store administration, access *WooCommerce > Settings > Checkout* and then, in the listed gateway options, select *Mercado Pago - Subscriptions gateway*;
