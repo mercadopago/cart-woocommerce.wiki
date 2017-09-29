@@ -26,7 +26,7 @@ Here you can map each payment state to a given order status. Only make changes o
 These fields are general fields of your store.
   * *Statement Descriptor*: The description that will be shown in your customer's invoice;
   * *Store Category*: Sets up the category of the store;
-  * *Store Identificator*: A prefix to identify your store, when you have multiple stores for only one Mercado Pago account;
+  * *Store Identificator*: A prefix to identify your store, when you have multiple stores for only one Mercado Pago account.
 
 ### Test and Debug Options
-Offers logging tools so you can analyze problems that may be occurring. Maintain this if working in production with a stable system.
+Offers logging tools so you can analyze problems that may be occurring. Maintain this disabled if working in production with a stable system.
