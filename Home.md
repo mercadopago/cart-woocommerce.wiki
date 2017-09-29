@@ -60,3 +60,4 @@ Módulo de integração do Mercado Pago para WooCommerce
 * [Atualização](https://github.com/mercadopago/cart-woocommerce/wiki/Atualização)
 * [FAQ](https://github.com/mercadopago/cart-woocommerce/wiki/FAQ-Portuguese)
 * [Suporte Técnico](https://github.com/mercadopago/cart-woocommerce/wiki/Suporte-Técnico)
+* [Como Contribuir](https://github.com/mercadopago/cart-woocommerce/wiki/Como-Contribuir)
