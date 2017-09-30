@@ -1,4 +1,4 @@
-Instant Payment Notifications (IPN) is a mechanism that enables your store to receive messages from Mercado Pago server about the status of a given payment. In this plugin, you don't need to worry about IPN configuration as it is already implemented and configured for you. There are only a few considerations to take in view:
+Instant Payment Notifications (IPN) is a mechanism that enables your store to receive messages from Mercado Pago server about the status of a given payment. In this plugin, you don't need to worry about IPN configuration as it is already implemented and configured for you.
 
 ### Configuring IPN for Subscriptions
 Subscriptions is the only gateway that you must configure IPN to properly receive notifications in your server. To configure it, do as follow:
