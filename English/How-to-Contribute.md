@@ -23,12 +23,12 @@ git clone git@github.com:mercadopago/cart-woocommerce.wiki.git
 ├── _Footer.md
 ├── Home.md
 ├── images
-├── Portuguese
-└── Spanish
+├── Portugues
+└── Espanol
 
 ```
 
-The directories `English`, `Portuguese`, and `Spanish` contains specific documentation for each language.
+The directories `English`, `Portugues`, and `Espanol` contains specific documentation for each language.
 
 It's possible generate new files into each directory in the follow away:
 
