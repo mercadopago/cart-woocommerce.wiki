@@ -3,7 +3,7 @@ Instant Payment Notifications (IPN) is a mechanism that enables your store to re
 ### Configuring IPN for Subscriptions
 Subscriptions is the only gateway that you must configure IPN to properly receive notifications in your server. To configure it, do as follow:
 
-1. In your store administration, access *WooCommerce > Settings > Checkout* and then, in the listed gateway options, select *Mercado Pago - Subscriptions gateway*;
+1. In your store administration, access *WooCommerce > Settings > Checkout* and then, in the listed gateway options, select *Mercado Pago - Subscriptions*;
 
 2. Take note of the informed URL in *Instant Payment Notification (IPN) URL* field and access the IPN/Webhook environment for you country, given the selected gateway option: [Argentina](https://www.mercadopago.com.ar/ipn-notifications), [Brazil](https://www.mercadopago.com.br/ipn-notifications), or [Mexico](https://www.mercadopago.com.mx/ipn-notifications).
 
