@@ -28,7 +28,7 @@ git clone git@github.com:mercadopago/cart-woocommerce.wiki.git
 
 ```
 
-Os diretórios `English`, `Portuguese`, e `Spanish` contém documentações específicas para cada linguagem.
+Os diretórios `English`, `Portugues`, e `Espanol` contém documentações específicas para cada linguagem.
 
 É possível gerar novos arquivos em cada diretório da seguinte maneira:
 
