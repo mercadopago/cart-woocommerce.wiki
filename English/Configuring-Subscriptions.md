@@ -26,7 +26,7 @@ How the payment option behaves.
 # Creating an Assignable Product
 A subscription needs a special kind of product, that will be sold periodically. You can configure a product to be assignable following bellow steps:
 
-1. Go to *Products > Products > Add Product Button*. The opened page should contain the product details and fields in *Product Data* window.<br>[[/images/wiki3/subscription_checkout_product.png|Subscription Checkout Product]]
+1. Go to *Products > Add Product Button*. The opened page should contain the product details and fields in *Product Data* window.<br>[[/images/wiki3/subscription_checkout_product.png|Subscription Checkout Product]]
 2. Complete your product informations (name, price, images, etc), and then check *Recurrent Product* checkbox.
 3. Fill the information fields for the subscription: *Frequency* (frequency of which the charges will be made to your customer), *Frequency Type* (frequency type can be in [Days] or [Months]), and *End Date* (date that the signature should end).
 
