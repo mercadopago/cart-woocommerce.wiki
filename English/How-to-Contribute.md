@@ -38,7 +38,7 @@ touch English/New-Wiki-Page.md
 
 This will generate a wiki page with the name of `New Wiki Page`.
 
-For images we should use the `images` directory and use the follow syntax do link each image into the content:
+For images we should use the `images` directory and use the follow syntax to link each image into the content:
 
 ```
 [[/images/image-name.png|Alt text]]
