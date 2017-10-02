@@ -13,7 +13,7 @@ Para usar Mercado Envios, necesita que lo configure como un medio de envío en W
 2. Haga clic en *ver* de la zona creada.<br>[[/images/wiki3/me_1.png|Mercado Envios 1]]
 3. Haga clic en *Agregar medio de envío* y seleccione *Mercado Envios - Normal* o *Mercado Envios - Express*. Este proceso tiene que ser repetido dos veces, hasta que normal y expreso sean configurados.<br>[[/images/wiki3/me_2.png|Mercado Envios 2]]
 4. Ahora usted puede también fijar la opción *Envío Gratis* y/o mostrar el *Tiempo de Entrega* estimado en el cálculo del envío.<br>[[/images/wiki3/me_3.png|Mercado Envios 3]]
-5. Mercado Envios está listo para su uso, pero no olvide habilitar *Checkout Básico* para el correcto funcionamiento de *Mercado Envios* e informar las dimensiones de sus productos.<br>[[/images/wiki3/me_4.png Mercado Envios 4]
+5. Mercado Envios está listo para su uso, pero no olvide habilitar *Checkout Básico* para el correcto funcionamiento de *Mercado Envios* e informar las dimensiones de sus productos.<br>[[/images/wiki3/me_4.png|Mercado Envios 4]
 
 > IMPORTANTE 1: Su cuenta de Mercado Pago debe ser una *Cuenta de Vendedor*;
 
