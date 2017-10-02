@@ -11,6 +11,6 @@ Cómo se muestra el pago.
 
 ### Opciones de Pago
 Cómo se comporta la opción de pago.
-  * *Cupones*: habilitar cupones de campañas para descuentos;
-  * *Modo Binario*: Al cargar una Tarjeta de Crédito, solo se aceptará el estado [aprobado] o [rechazado];
-  * *Descuento por Gateway*: Ofrece un descuento porcentual para sus clientes si utilizan Tarjetas de Crédito como medio de pago.
+  * *Cupones*: habilitar cupones de campañas para descuentos;
+  * *Modo Binario*: Al cargar una Tarjeta de Crédito, solo se aceptará el estado [aprobado] o [rechazado];
+  * *Descuento por Gateway*: Ofrece un descuento porcentual para sus clientes si utilizan Tarjetas de Crédito como medio de pago.
