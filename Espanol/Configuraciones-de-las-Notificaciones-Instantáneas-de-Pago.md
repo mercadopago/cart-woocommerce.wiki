@@ -11,7 +11,7 @@ Suscripción es el único gateway que debe configurar la IPN para recibir correc
 
 > CONSEJO 1: Al configurar o probar sus IPN/Webhooks y comunicaciones de servidor, asegúrese de que su servidor pueda acceder al servidor de Mercado Pago.
 
-> CONSEJO 2: Asegúrese de que su firewall tiene los [Ranges de IP de Mercado Pago](https://www.mercadopago.com.ar/developers/en/api-docs/basics/design-considerations#ip-range) dentro de su white-list.
+> CONSEJO 2: Asegúrese de que su firewall tiene los [Intervalos de IP de Mercado Pago](https://www.mercadopago.com.ar/developers/en/api-docs/basics/design-considerations#ip-range) dentro de su white-list.
 
 > CONSEJO 3: Preste atención a que Mercado Pago utiliza el protocolo TSL versión 1.0, por lo que su servidor necesita soportar/aceptar conexiones con esta versión de protocolo.
 
