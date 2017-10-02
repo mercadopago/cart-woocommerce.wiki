@@ -13,7 +13,7 @@ To use Mercado Envios, you need it to be configured as a shipping method in WooC
 2. Click in *view* of the zone created.<br>[[/images/wiki3/me_1.png|Mercado Envios 1]]
 3. Click in *Add shipping method* and selected *Mercado Envios - Normal* or *Mercado Envios - Express*. This process has to be repeated twice, until normal and express are set.<br>[[/images/wiki3/me_2.png|Mercado Envios 2]]
 4. Now you can also set the *Free Shipping* option and/or show the estimated *Delivery Time* in the shipping calculation.<br>[[/images/wiki3/me_3.png|Mercado Envios 3]]
-5. Mercado Envios is ready for use, but do not forget to enable *Basic Checkout* for the correct operation of *Mercado Envios* and to inform the dimensions of your products.<br>[[/images/wiki3/me_4.png|Mercado Envios 3]]
+5. Mercado Envios is ready for use, but do not forget to enable *Basic Checkout* for the correct operation of *Mercado Envios* and to inform the dimensions of your products.<br>[[/images/wiki3/me_4.png|Mercado Envios 4]]
 
 > IMPORTANT 1: Your Mercado Pago account must be a *Seller Account*;
 
