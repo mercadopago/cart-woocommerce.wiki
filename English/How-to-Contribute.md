@@ -30,7 +30,7 @@ git clone git@github.com:mercadopago/cart-woocommerce.wiki.git
 
 The directories `English`, `Portugues`, and `Espanol` contains specific documentation for each language.
 
-It's possible generate new files into each directory in the follow away:
+It's possible generate new files into each directory in the follow way:
 
 ```
 touch English/New-Wiki-Page.md
