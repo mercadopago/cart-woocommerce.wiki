@@ -1,4 +1,4 @@
-Se você já instalou uma versão anterior do WooCommerce Mercado Pago, siga as instruções. Da mesma forma como foi a instalação, novamente você tem duas opções: da sua loja do WordPress ou baixando e copiando manualmente o diretório do módulo.
+Se você já instalou uma versão anterior do WooCommerce MercadoPago, siga as instruções. Da mesma forma como foi a instalação, novamente você tem duas opções: da sua loja do WordPress ou baixando e copiando manualmente o diretório do módulo.
 
 ### Upgrade a partir do WordPress
 1. Na administração da sua loja, vá para a opção *Plugins* na barra lateral;
