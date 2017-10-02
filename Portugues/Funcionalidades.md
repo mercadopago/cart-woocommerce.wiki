@@ -14,7 +14,7 @@ O módulo do Mercado Pago para WooCommerce é integrado com as seguintes funcion
 * [Outros Meios de Pagamento, como os Boletos](https://www.mercadopago.com.br/developers/en/solutions/payments/custom-checkout/charge-with-other-methods/)<br>[[/images/wiki3/ticket.png|Tickets]]
 
 ### Outras Funcionalidades
-* Checagem de credenciais e status de plataforma
+* Checagens de credenciais e status de plataforma
 * Página de sucesso customizável
 * Calculadora de parcelas
 * Conversão de moedas
