@@ -2,7 +2,7 @@ En esta página se explica cómo configurar el módulo para aceptar pagos con Ta
 
 [[/images/wiki3/custom_checkout_config.png|Configuraciones de Checkout Personalizado]]
 
-Si ha configurado correctamente sus credenciales en <a href="https://github.com/mercadopago/cart-woocommerce/wiki/Configuraciones-Generales-de-Mercado-Pago"> Configuraciones Generales de Mercado Pago</a>, puede ahora personalizar su checkout por Tarjeta de Crédito:
+Si ha configurado correctamente sus credenciales en <a href="https://github.com/mercadopago/cart-woocommerce/wiki/Configuraciones-Generales-de-Mercado-Pago">Configuraciones Generales de Mercado Pago</a>, puede ahora personalizar su checkout por Tarjeta de Crédito:
 
 ### Interface de Checkout
 Cómo se muestra el pago.
