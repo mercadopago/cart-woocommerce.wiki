@@ -15,7 +15,7 @@
 ### Alojamiento
 * Puede sobreescribir el archivo .htaccess
 
-### Versiones PHP
+### Versiones de PHP
 * <a href="http://php.net/">PHP</a> 5.6 o mayor, con soporte para cURL
 
 ### MySQL Versiones
