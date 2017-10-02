@@ -14,7 +14,7 @@ The module of Mercado Pago for WooCommerce is integrated with the following feat
 * [Other Payment Methods, Such as Tickets](https://www.mercadopago.com.br/developers/en/solutions/payments/custom-checkout/charge-with-other-methods/)<br>[[/images/wiki3/ticket.png|Tickets]]
 
 ### Other Features
-* Credentials and platform status checking
+* Credentials and platform status checkings
 * Customizable success page
 * Installments calculator
 * Currency conversion
