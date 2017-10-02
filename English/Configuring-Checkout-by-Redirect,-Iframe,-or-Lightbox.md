@@ -1,6 +1,6 @@
 This page will explain how to configure the module to accept payments with Basic Checkout in Redirect, Iframe or Lightbox. On your store administration, go to *WooCommerce > Settings > Checkout* tab. In *Checkout Options*, click in *Mercado Pago - Basic Checkout*. You should get the following page:
 
-[[/images/wiki3/basic_checkout_config.png|Installation Instructions]]
+[[/images/wiki3/basic_checkout_config.png|Basic Checkout]]
 
 If you have properly configured your credentials in <a href="https://github.com/mercadopago/cart-woocommerce/wiki/General-Mercado-Pago-Settings">General Mercado Pago Settings</a>, then you can now customize your ticket checkout:
 
