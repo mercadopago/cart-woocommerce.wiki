@@ -1,7 +1,7 @@
 En esta página se explica cómo configurar el módulo para aceptar Mercado Envios.
 
 ### Habilite su Mercado Envios
-Para utilizar Mercado Envios, debe habilitarlo en su cuenta de Mercado Pago. Puede hacerlo, de acuerdo con su país, en los siguientes enlaces:
+Para utilizar Mercado Envios, debe habilitarlo en su cuenta de Mercado Pago. Puede hacerlo, de acuerdo con su país, en los siguientes links:
   * *Argentina*: http://shipping.mercadopago.com.ar/optin/doOptin
   * *Brasil*: http://shipping.mercadopago.com.br/optin/doOptin
   * *México*: http://shipping.mercadopago.com.mx/optin/doOptin
