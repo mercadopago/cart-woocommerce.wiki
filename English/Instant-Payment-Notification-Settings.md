@@ -15,4 +15,4 @@ Subscriptions is the only gateway that you must configure IPN to properly receiv
 
 > HINT 3: Pay attention that Mercado Pago uses TSL protocol version 1.0, so your server needs to support/accept connections with this protocol version.
 
-> HINT 4: Make sure that any other WordPress plugin tries to block Mercado Pago.
+> HINT 4: Make sure that any other WordPress plugin can block Mercado Pago.
