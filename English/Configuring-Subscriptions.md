@@ -29,4 +29,4 @@ A subscription needs a special kind of product, that will be sold periodically. 
 2. Complete your product informations (name, price, images, etc), and then check *Recurrent Product* checkbox;
 3. Fill the information fields for the subscription: *Frequency* (frequency of which the charges will be made to your customer), *Frequency Type* (frequency type can be in [Days] or [Months]), and *End Date* (date that the signature should end).
 
-> IMPORTANT 1: A subscription should be unique in the customer cart. Customers can only sign a product each time, and it can't be mixed with other non-assignable products.
+> IMPORTANT: A subscription should be unique in the customer cart. Customers can only sign a product each time, and it can't be mixed with other non-assignable products.
