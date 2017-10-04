@@ -27,7 +27,8 @@ Aqui você pode mapear cada estado de pagamento para um determinado estado de pe
 Esses campos são campos gerais da sua loja.
   * *Descritor da Declaração*: A descrição que será mostrada na fatura do seu cliente;
   * *Categoria da Loja*: Define a categoria da loja;
-  * *Identificador da Loja*: Um prefixo para identificar sua loja, quando você possui várias lojas para uma única conta do Mercado Pago.
+  * *Identificador da Loja*: Um prefixo para identificar sua loja, quando você possui várias lojas para uma única conta do Mercado Pago;
+  * *Domínio Customizado para IPN*: Caso sua loja esteja hospedada em um subdomínio, será preciso informar a URL completa da sua loja.
 
 ### Opções de Debug e Teste
 Oferece ferramentas de registro para que você possa analisar possíveis problemas que possam estar ocorrendo. Mantenha isso desabilitado se estiver trabalhando em produção com um sistema estável
