@@ -26,7 +26,8 @@ Puede asignar un estado de pago a un estado de pedido. Sólo haga cambios acá e
 Estos campos son campos generales de su tienda.
   * *Descripción de la Factura*: La descripción que se mostrará en la factura de su cliente;
   * *Categoría de la Tienda*: Configura la categoría de la tienda;
-  * *Identificador de Tienda*: Un prefijo para identificar su tienda, cuando tiene varias tiendas para una sola cuenta de Mercado Pago.
+  * *Identificador de Tienda*: Un prefijo para identificar su tienda, cuando tiene varias tiendas para una sola cuenta de Mercado Pago;
+  * *Dominio personalizado para IPN*: Si su tienda está alojada en un subdominio, entonces es necesario informar la URL completa de la tienda.
 
 ### Opciones de Prueba y Debug
 Ofrece herramientas de registro para que pueda analizar problemas que puedan estar ocurriendo. Manténgalo desactivado si trabaja en producción con un sistema estable.
