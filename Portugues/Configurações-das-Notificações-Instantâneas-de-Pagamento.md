@@ -1,5 +1,10 @@
 Notificação Instantânea de Pagamento (IPN) é um mecanismo que permite que sua loja receba mensagens do servidor do Mercado Pago informando o estado de um determinado pagamento. Neste plugin, você não precisa se preocupar com a configuração da IPN pois ela já está implementada e configurada.
 
+### IPN em Subdomínios
+Caso você possua uma loja hospedada em um subdomínio, por exemplo *https://algumdominio.com/algumsubdominio*, será necessário configurar uma URL customizada. Vá em [Configurações Gerais do Mercado Pago](https://github.com/mercadopago/cart-woocommerce/wiki/Configurações-Gerais-do-Mercado-Pago) para configurá-la.
+
+When you have a store hosted in a subdomain, for example *https://somedomain.com/somesubdomain*, it will be necessary to configure a custom URL. Go to [General Mercado Pago Settings](https://github.com/mercadopago/cart-woocommerce/wiki/General-Mercado-Pago-Settings) to configure it.
+
 ### Configurando a IPN para Assinaturas
 Assinaturas é o único gateway que você deve configurar a IPN para receber corretamente as notificações em seu servidor. Para configurá-lo, faça o seguinte:
 
