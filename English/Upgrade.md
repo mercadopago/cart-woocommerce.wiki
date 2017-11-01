@@ -7,7 +7,7 @@ If you already had installed a previous version of WooCommerce MercadoPago, plea
 
 ### Upgrade with Manual Download
 1. Get the module sources from a repository (<a href="https://github.com/mercadopago/cart-woocommerce/archive/master.zip">Github</a> or <a href="https://br.wordpress.org/plugins/woocommerce-mercadopago/">WordPress Plugin Directory</a>);
-2. Unzip the folder and find "woocommerce-mercadopago" directory;
+2. Unzip the folder and change its name to "woocommerce-mercadopago";
 3. Go to *[WordPressRootDirectory]/wp-content/plugins/* directory and delete the existing directory "woocommerce-mercadopago";
 4. Copy "woocommerce-mercadopago" directory to *[WordPressRootDirectory]/wp-content/plugins/* directory.
 
