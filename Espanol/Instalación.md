@@ -14,7 +14,7 @@ Usted tiene dos opciones para instalar este módulo: desde su tienda de WordPres
 
 1. Obtenga las fuentes del módulo desde un repositorio (<a href="https://github.com/mercadopago/cart-woocommerce/archive/master.zip">Github</a> o <a href="https://br.wordpress.org/plugins/woocommerce-mercadopago/">WordPress Plugin Directory</a>);
 
-2. Descomprimir la carpeta y encontrar el directorio "woocommerce-mercadopago";
+2. Descomprimir la carpeta y cambie su nombre para "woocommerce-mercadopago";
 
 3. Copie el directorio "woocommerce-mercadopago" en el directorio *[WordPressRootDirectory]/wp-content/plugins/*. ¡Está hecho!
 
