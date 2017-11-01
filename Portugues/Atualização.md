@@ -7,7 +7,7 @@ Se você já instalou uma versão anterior do WooCommerce MercadoPago, siga as i
 
 ### Atualizar com Download Manual
 1. Obtenha o código fonte do módulo de um repositório (<a href="https://github.com/mercadopago/cart-woocommerce/archive/master.zip">Github</a> ou <a href="https://br.wordpress.org/plugins/woocommerce-mercadopago/">WordPress Plugin Directory</a>);
-2. Descompacte a pasta e encontre o diretório "woocommerce-mercadopago;
+2. Descompacte a pasta e renomeie-a para "woocommerce-mercadopago;
 3. Vá para o diretório *[WordPressRootDirectory]/wp-content/plugins/* e exclua o diretório existente "woocommerce-mercadopago";
 4. Copie o diretório "woocommerce-mercadopago" para *[WordPressRootDirectory]/wp-content/plugins/* directory.
 
