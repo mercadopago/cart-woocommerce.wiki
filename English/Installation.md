@@ -14,7 +14,7 @@ You have two options to install this module: from your WordPress Store, or by do
 
 1. Get the module sources from a repository (<a href="https://github.com/mercadopago/cart-woocommerce/archive/master.zip">Github</a> or <a href="https://br.wordpress.org/plugins/woocommerce-mercadopago/">WordPress Plugin Directory</a>);
 
-2. Unzip the folder and find "woocommerce-mercadopago" directory;
+2. Unzip the folder and change its name to "woocommerce-mercadopago";
 
 3. Copy "woocommerce-mercadopago" directory to *[WordPressRootDirectory]/wp-content/plugins/* directory. Its done!
 
