@@ -14,7 +14,7 @@ Você tem duas opções para instalar este módulo: da sua loja WordPress, ou fa
 
 1. Obtenha o código fonte do módulo de um repositório (<a href="https://github.com/mercadopago/cart-woocommerce/archive/master.zip">Github</a> ou <a href="https://br.wordpress.org/plugins/woocommerce-mercadopago/">WordPress Plugin Directory</a>);
 
-2. Descompacte a pasta e encontre o diretório "woocommerce-mercadopago";
+2. Descompacte a pasta e renomeie-a para "woocommerce-mercadopago";
 
 3. Copie o diretório "woocommerce-mercadopago" para dentro do diretório *[WordPressRootDirectory]/wp-content/plugins/*. Está feito!
 
