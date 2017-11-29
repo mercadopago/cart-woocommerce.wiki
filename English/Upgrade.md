@@ -20,6 +20,7 @@ Deactivate the plugin Woo Mercado Pago Module;
    2. Install the plugin WooCommerce MercadoPago;
    3. Activate the plugin WooCommerce MercadoPago;
    4. Configure the plugin WooCommerce MercadoPago;
+* You can find the version 3.x in this link: https://wordpress.org/plugins/woocommerce-mercadopago/;
 * The soon as posible we'll be placing a native migration as a feature for version 2.x.
 
 To confirm that your module is really updated, you can see in *Plugins* item in the store administration menu, and check your just updated module. The version should match the just-updated plugin.
