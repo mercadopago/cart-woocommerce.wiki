@@ -15,11 +15,11 @@ If you already had installed a previous version of WooCommerce MercadoPago, plea
 Before updating, please, consider the following:
 * This is a major update (2.x to 3.x) and also we’re moving the project’s slugname in WordPress Plugin Directory, so creating a backup of your site and data should be a good idea;
 * For now, the update consists in the following steps:
-Deactivate the plugin Woo Mercado Pago Module;
-   1. Uninstall the plugin Woo Mercado Pago Module;
-   2. Install the plugin WooCommerce MercadoPago;
-   3. Activate the plugin WooCommerce MercadoPago;
-   4. Configure the plugin WooCommerce MercadoPago;
+   1. Deactivate the plugin Woo Mercado Pago Module;
+   2. Uninstall the plugin Woo Mercado Pago Module;
+   3. Install the plugin WooCommerce MercadoPago;
+   4. Activate the plugin WooCommerce MercadoPago;
+   5. Configure the plugin WooCommerce MercadoPago.
 * You can find the version 3.x in this link: https://wordpress.org/plugins/woocommerce-mercadopago/;
 * The soon as posible we'll be placing a native migration as a feature for version 2.x.
 
