@@ -19,7 +19,7 @@ Antes de atualizar, por favor, considere o seguinte:
    2. Desinstalar o plugin Woo Mercado Pago Module;
    3. Instalar o plugin WooCommerce MercadoPago;
    4. Ativar o plugin WooCommerce MercadoPago;
-   5. Configurar o plugin WooCommerce MercadoPago;
+   5. Configurar o plugin WooCommerce MercadoPago.
 * Você pode obter a versão 3.x no link: https://wordpress.org/plugins/woocommerce-mercadopago/;
 * O quanto antes estaremos disponibilizando uma migração nativa como uma funcionalidade para a versão 2.x.
 
