@@ -11,6 +11,18 @@ Se você já instalou uma versão anterior do WooCommerce MercadoPago, siga as i
 3. Vá para o diretório *[WordPressRootDirectory]/wp-content/plugins/* e exclua o diretório existente "woocommerce-mercadopago";
 4. Copie o diretório "woocommerce-mercadopago" para *[WordPressRootDirectory]/wp-content/plugins/* directory.
 
+### Atualização de 2.x para 3.x
+Antes de atualizar, por favor, considere o seguinte:
+* Esta é uma atualização grande (2.x para 3.x) e além disso estamos migrando o slugname do projeto na WordPress Plugin Directory, então criar um backup do seu site e dos seus dados pode ser uma boa ideia;
+* No momento, a atualização consiste nos seguintes passos:
+   1. Desativar o plugin Woo Mercado Pago Module;
+   2. Desinstalar o plugin Woo Mercado Pago Module;
+   3. Instalar o plugin WooCommerce MercadoPago;
+   4. Ativar o plugin WooCommerce MercadoPago;
+   5. Configurar o plugin WooCommerce MercadoPago;
+* Você pode obter a versão 3.x no link: https://wordpress.org/plugins/woocommerce-mercadopago/;
+* O quanto antes estaremos disponibilizando uma migração nativa como uma funcionalidade para a versão 2.x.
+
 Para confirmar que seu módulo está realmente atualizado, você pode ver no item *Plugins* no menu de administração da loja e verificar a atualização do seu módulo. A versão deve corresponder ao plugin atualizado recentemente.
 
 > DICA: Lembre-se sempre de fazer um backup dos seus dados e de seu sistema antes de fazer qualquer alteração.
