@@ -26,8 +26,6 @@ Install the payment processor in WooCommerce and take your sales to another leve
 
 <span></span>
 
-> NOTE
->
 > Note
 >
 > All our modules have an open source license. **Do you want to participate in its construction?** [Suggest improvements and editions](https://github.com/mercadopago/cart-woocommerce) on Github.
@@ -42,8 +40,6 @@ With these payment options we cover the needs of each business. Review the featu
 | Payment experience | Your customers pay from the Mercado Pago page with a redirect (outside your store) or modal (inside your store) format. | Your customers pay without leaving your online store.         |
 | Guest users        | Your customers can pay with or without an account in Mercado Pago.                                                      | Your customers pay as guests, without a Mercado Pago account. |
 
-> NOTE
->
 > Note
 >
 > Check out the [Checkout Mercado Pago documentation](https://www.mercadopago.com.ar/developers/es/guides/payments/web-payment-checkout/introduction/) to learn more about all its characteristics and functionalities.
