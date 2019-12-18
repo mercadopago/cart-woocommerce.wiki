@@ -26,8 +26,6 @@ Install the payment processor in WooCommerce and take your sales to another leve
 
 <span></span>
 
-> Note
->
 > All our modules have an open source license. **Do you want to participate in its construction?** [Suggest improvements and editions](https://github.com/mercadopago/cart-woocommerce) on Github.
 
 ## Checkout types
