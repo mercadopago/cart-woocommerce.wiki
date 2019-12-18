@@ -40,10 +40,8 @@ Excellent! You will see the module installed in the Plugins section of your admi
 
 Manually, follow these steps for installation: 
 
-1) Download the .zip file directly from our Github or from the directory of modules of WordPress.
+1) [Download](https://github.com/mercadopago/cart-woocommerce/archive/master.zip) the .zip file directly from our Github or from the directory of modules of WordPress.
                     
-> [Download](https://github.com/mercadopago/cart-woocommerce/archive/master.zip)
-
 2) Unzip the downloaded folder and change the name to ‘woocommerce-mercadopago’.
 
 3) Connect to your web server and copy the file ‘woocommerce-mercadopago’ into your WordPress directory, in the ‘Plugins’ folder.
