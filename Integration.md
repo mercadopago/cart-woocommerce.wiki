@@ -10,7 +10,7 @@ Once the module is installed, follow these steps to integrate:
 
 Done! With this you can capture the payments you receive in WooCommerce with your Mercado Pago account.
 
-![Credentials flow](/images/woocomerce/es_woo_credenciales.gif)
+![Credentials flow](https://www.mercadopago.com.ar/developers/bundles/images/es_woo_credenciales.gif?v=bece1129f8df0721dc479be5497e7594)
 
 > Important
 >
