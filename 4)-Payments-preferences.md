@@ -6,7 +6,7 @@ Find the payment preference settings in the WooCommerce *Settings* once you have
 
 Enter the **name of the business** to appear on your customers' invoice and make it easier for them to recognize the payment when a purchase summary arrives. Select to which **category** the products or services offered by the store belong and make other adjustments according to your needs.
 
-![Basic information](/images/woocomerce/es_info_basica.png)
+![Basic information](https://www.mercadopago.com.br/developers/bundles/images/br_info_basica.png?v=45f04f585896949d3a48fc126a6fed1b)
 
 > WARNING
 >
