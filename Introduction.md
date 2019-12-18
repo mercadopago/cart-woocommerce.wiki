@@ -1,6 +1,3 @@
-# Mercado Pago on WooCommerce
-<br/>
-
 The Mercado Pago module for WooCommerce allows you to expand the functionalities of your online store and offer a unique payment experience for your customers.
 
 If you already use WooCommerce to create e-commerce sites in WordPress, one of the most popular content managers worldwide, you can count on our module to add a trusted payment processor on your website or that of your clients.
@@ -38,6 +35,4 @@ With these payment options we cover the needs of each business. Review the featu
 | Payment experience | Your customers pay from the Mercado Pago page with a redirect (outside your store) or modal (inside your store) format. | Your customers pay without leaving your online store.         |
 | Guest users        | Your customers can pay with or without an account in Mercado Pago.                                                      | Your customers pay as guests, without a Mercado Pago account. |
 
-> Note
->
 > Check out the [Checkout Mercado Pago documentation](https://www.mercadopago.com.ar/developers/es/guides/payments/web-payment-checkout/introduction/) to learn more about all its characteristics and functionalities.
