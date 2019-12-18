@@ -12,6 +12,4 @@ Done! With this you can capture the payments you receive in WooCommerce with you
 
 ![Credentials flow](https://www.mercadopago.com.ar/developers/bundles/images/es_woo_credenciales.gif?v=bece1129f8df0721dc479be5497e7594)
 
-> Important
->
 > The [credentials](https://www.mercadopago.com.ar/developers/es/guides/localization/credentials) are the keys that uniquely identify you within the platform. To operate in a **test environment** with which to simulate online payments, use the test credentials. Use **production** credentials to receive real payments.
