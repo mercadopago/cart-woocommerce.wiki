@@ -1,6 +1,6 @@
 [[/images/logo.png|Mercado Pago]]
 
-#Mercado Pago plugin for WooCommerce
+# Mercado Pago plugin for WooCommerce
 
 The Mercado Pago plugin for WooCommerce allows you to expand the functionalities of your online store and offer a unique payment experience for your customers.
 
