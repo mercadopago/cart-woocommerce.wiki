@@ -18,7 +18,7 @@ Review the installation requirements and follow the steps we indicate, it will o
 | Additional Settings           | safe_mode off * memory_limite bigger than 256MB (512MB recommended)                           |
 | SSL                         	| SSL Certificate 	                                                                            |
 
-> Importante
+> Important
 >
 > You can use the HTTP protocol while in ‘Testing’ mode and not making real transactions. When you go to Production you must have an **SSL certificate** to offer a **secure navigation** that protects your data and those of your customers. Once you have it, the path to your online store must respond to the **HTTPS protocol**.
 
@@ -43,8 +43,6 @@ Manually, follow these steps for installation:
 1) Download the .zip file directly from our Github or from the directory of modules of WordPress.
                     
 > [Download](https://github.com/mercadopago/cart-woocommerce/archive/master.zip)
->
-> [Mercado Pago module for WooCommerce ](https://github.com/mercadopago/cart-woocommerce/archive/master.zip)
 
 2) Unzip the downloaded folder and change the name to ‘woocommerce-mercadopago’.
 
@@ -64,8 +62,4 @@ We advise you to make a **backup copy of your store** before making any changes.
 
 Then execute the steps of a **new installation** to update your page with the latest available version of the Mercado Pago module.
 
----
-
 > Keep the module always updated in the latest version. 
-
----
