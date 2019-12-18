@@ -18,8 +18,6 @@ Review the installation requirements and follow the steps we indicate, it will o
 | Additional Settings           | safe_mode off * memory_limite bigger than 256MB (512MB recommended)                           |
 | SSL                         	| SSL Certificate 	                                                                            |
 
-> Important
->
 > You can use the HTTP protocol while in ‘Testing’ mode and not making real transactions. When you go to Production you must have an **SSL certificate** to offer a **secure navigation** that protects your data and those of your customers. Once you have it, the path to your online store must respond to the **HTTPS protocol**.
 
 ## Automatic installation
