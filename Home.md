@@ -6,8 +6,6 @@ The Mercado Pago plugin for WooCommerce allows you to expand the functionalities
 
 ## Documentation in English
 
-For a better experience, you will be redirected to our site by clicking on the links below:
-
 * [Introduction](https://www.mercadopago.com.ar/developers/en/plugins_sdks/plugins/official/woo-commerce/#bookmark_introduction)
 * [Installation requirements](https://www.mercadopago.com.ar/developers/en/plugins_sdks/plugins/official/woo-commerce/#bookmark_installation_requirements)
 * [Installation](https://www.mercadopago.com.ar/developers/en/plugins_sdks/plugins/official/woo-commerce/#bookmark_installation)
