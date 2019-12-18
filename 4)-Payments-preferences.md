@@ -8,10 +8,6 @@ Enter the **name of the business** to appear on your customers' invoice and make
 
 ![Basic information](https://www.mercadopago.com.br/developers/bundles/images/br_info_basica.png?v=45f04f585896949d3a48fc126a6fed1b)
 
-> WARNING
->
-> Important
->
 > **Are you a Mercado Pago partner?** Don’t forget to enter your Sponsor_ID, so we can identify all your transactions and know how many orders your account processes.
 
 <span></span>
