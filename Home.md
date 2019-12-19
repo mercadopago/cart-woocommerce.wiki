@@ -2,8 +2,6 @@ The Mercado Pago plugin for WooCommerce allows you to expand the functionalities
 
 ## Documentation in English
 
-For a better experience, you will be redirected to our site by clicking on the links below:
-
 * [Introduction](https://github.com/mercadopago/cart-woocommerce/wiki/1\)\-Introduction)
 * [Installation](https://github.com/mercadopago/cart-woocommerce/wiki/2\)\-Installation)
 * [Integration](https://github.com/mercadopago/cart-woocommerce/wiki/3\)\-Integration)
