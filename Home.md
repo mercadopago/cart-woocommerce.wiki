@@ -4,11 +4,11 @@ The Mercado Pago plugin for WooCommerce allows you to expand the functionalities
 
 For a better experience, you will be redirected to our site by clicking on the links below:
 
-* [Introduction](https://www.mercadopago.com/developers/en/plugins_sdks/plugins/woocommerce/introduction/)
-* [Installation](https://www.mercadopago.com/developers/en/plugins_sdks/plugins/woocommerce/instalation/)
-* [Integration](https://www.mercadopago.com/developers/en/plugins_sdks/plugins/woocommerce/integration/)
-* [Payments preferences](https://www.mercadopago.com/developers/en/plugins_sdks/plugins/woocommerce/preferences/)
-* [Test and receive payments](https://www.mercadopago.com/developers/en/plugins_sdks/plugins/woocommerce/receive-payments/)
+* [Introduction](https://github.com/mercadopago/cart-woocommerce/wiki/1)-Introduction)
+* [Installation](https://github.com/mercadopago/cart-woocommerce/wiki/2)-Installation)
+* [Integration](https://github.com/mercadopago/cart-woocommerce/wiki/3)-Integration)
+* [Payments preferences](https://github.com/mercadopago/cart-woocommerce/wiki/4)-Payments-preferences)
+* [Test and receive payments](https://github.com/mercadopago/cart-woocommerce/wiki/5)-Test-and-receive-payments)
 
 ## Documentación en Español
 
